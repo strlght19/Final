@@ -1174,8 +1174,7 @@ PrefabInstance:
       propertyPath: m_EditorClassIdentifier
       value: Assembly-CSharp::FlagScript
       objectReference: {fileID: 0}
-    m_RemovedComponents:
-    - {fileID: 8044950077591701352, guid: 303ccef2fd2a9bc44a4015de4aaf15a3, type: 3}
+    m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents:

@@ -18,7 +18,7 @@ public class GameManager : MonoBehaviour
     public Vector3 EnemySpawnPos;
 
     //Prefab for the friend
-    public FriendScript 
+    public FriendScript _Friend;
 
     //A link to the player
     public PlayerScript Player;
