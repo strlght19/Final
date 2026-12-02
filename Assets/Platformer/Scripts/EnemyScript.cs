@@ -76,10 +76,10 @@ public class EnemyScript : MonoBehaviour
 
     private void OnCollisionEneter2D(Collision2D other)
     {
-        if(other.otherCollider == Friend)
-        {
-            Destroy();
-        }
+        //if(other.compareTag("Friend")
+       // {
+       //     Destroy();
+       // }
 
 
     }
