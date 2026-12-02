@@ -74,6 +74,16 @@ public class EnemyScript : MonoBehaviour
             transform.localScale = new Vector3(1,1,1);
     }
 
+    private void OnCollisionEneter2D(Collision2D other)
+    {
+        if(other.otherCollider == Friend)
+        {
+            Destroy();
+        }
+
+
+    }
+
     private void OnDestroy()
     {
         //When I die, remove me from the list of enemies on the GM

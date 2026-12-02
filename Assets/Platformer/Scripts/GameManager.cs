@@ -21,6 +21,8 @@ public class GameManager : MonoBehaviour
     public PlayerScript Player;
     //Keep a list of all the monsters
     public List<EnemyScript> AllEnemies;
+
+
     
     void Start()
     {
