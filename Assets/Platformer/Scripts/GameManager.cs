@@ -17,10 +17,15 @@ public class GameManager : MonoBehaviour
     //Where do the monsters spawn?
     public Vector3 EnemySpawnPos;
 
+    //Prefab for the friend
+    public FriendScript _Friend;
+
     //A link to the player
     public PlayerScript Player;
     //Keep a list of all the monsters
     public List<EnemyScript> AllEnemies;
+
+
     
     void Start()
     {
